@@ -2,7 +2,8 @@
 进程是程序执行的一个实例
 * 状态转换
 
-![](/Snipaste_2017-12-10_21-15-38.png)
+![](https://raw.githubusercontent.com/wiki/abowloflrf/os-note/Snipaste_2017-12-10_21-15-38.png)
+
 ## 进程控制
 ## 进程同步
 ## 进程间通信
