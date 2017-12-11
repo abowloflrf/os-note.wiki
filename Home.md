@@ -3,7 +3,7 @@
 # [Chapter3 进程调度](https://github.com/abowloflrf/os-note/wiki/Chapter3-%E8%BF%9B%E7%A8%8B%E8%B0%83%E5%BA%A6)
 # [Chapter4 内存管理](https://github.com/abowloflrf/os-note/wiki/Chapter4-%E5%86%85%E5%AD%98%E7%AE%A1%E7%90%86)
 # Chapter5 进程与内存管理实例
-# Chapter6 文件系统
-# Chapter7 设备管理
+# [Chapter6 文件系统](https://github.com/abowloflrf/os-note/wiki/Chapter6-%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F)
+# [Chapter7 设备管理](https://github.com/abowloflrf/os-note/wiki/Chapter7-%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)
 # Chapter8 Linux文件系统
-# Chapter9 死锁
+# [Chapter9 死锁](https://github.com/abowloflrf/os-note/wiki/Chapter9-%E6%AD%BB%E9%94%81)
